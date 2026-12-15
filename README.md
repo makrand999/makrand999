@@ -32,7 +32,6 @@ I enjoy solving difficult technical problems.
 
 | Project | Description |
 |---|---|
-| [NewBlackbox](https://github.com/makrand999/NewBlackbox) | Exploring Android virtual environments, remote access, and deeper app-level control. |
 | [RemoteRoot](https://github.com/makrand999/RemoteRoot) | Remote Android access and device-control workflows. |
 | [MIT Attendance](https://github.com/makrand999/MIT_Attendance) | Attendance system integrated with the college ERP environment. |
 | [gg-lab](https://github.com/makrand999/gg-lab) | Algorithmic drawing project focused on engine and rendering logic. |
