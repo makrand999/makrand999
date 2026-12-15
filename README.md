@@ -46,20 +46,3 @@ I enjoy solving difficult technical problems, exploring system internals, and bu
 | [gg-lab](https://github.com/makrand999/gg-lab) | Algorithmic drawing project focused on engine and rendering logic. |
 
 ---
-
-### GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=makrand999&show_icons=true&hide_border=true&theme=transparent" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=makrand999&layout=compact&hide_border=true&theme=transparent" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=makrand999&hide_border=true&theme=transparent" />
-</p>
-
----
-
-### Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-makrand999-181717?style=for-the-badge&logo=github)](https://github.com/makrand999)
