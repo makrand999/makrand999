@@ -1,6 +1,6 @@
 # Hi, I'm Makrand Shinde 👋
 
-### Computer Science Student | Systems Engineering | Backend Development
+### Computer Science Student
 
 I'm interested in understanding all things — from algorithms and runtimes to operating systems, networks, and application security.
 
