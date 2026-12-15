@@ -2,13 +2,13 @@
 
 ### Computer Science Student | Systems Engineering | Backend Development
 
-I'm interested in understanding how software works beneath the abstractions — from algorithms and runtimes to operating systems, networks, and application security.
+I'm interested in understanding all things — from algorithms and runtimes to operating systems, networks, and application security.
 
-I enjoy solving difficult technical problems, exploring system internals, and building tools that connect software and hardware.
+I enjoy solving difficult technical problems.
 
 ---
 
-### About Me
+### About Me (for now)
 
 - 🎓 Computer Science student at MIT, Chhatrapati Sambhajinagar.
 - ⚙️ Interested in systems programming, performance, and optimisation.
