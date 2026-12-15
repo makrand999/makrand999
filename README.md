@@ -18,13 +18,12 @@ I enjoy solving difficult technical problems, exploring system internals, and bu
 
 ### Tech Stack
 
-**Languages**
+**Language**
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 
-**Tools & Technologies**
-
+**desktop**
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 
